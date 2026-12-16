@@ -19,4 +19,4 @@ Mahasiswa S1 Sistem Informasi di **Universitas Teknologi Digital Indonesia (UTDI
 
 #### Kontak
 - **Email:** faizrizkiawan499@gmail.com
-- **Domisili:** Yogyakarta, Indonesia
+- **Instagram:** @f.rizkiawan___
